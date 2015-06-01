@@ -25,6 +25,4 @@ Thông hút bể phốt quận Thanh Xuân
 
 Công ty vệ sinh môi trường đô thị hà nội
 
- ĐC: 30 Vương Thừa Vũ,Thanh Xuân, Hà Nội  
-  Mail: nguyencuong223344@gmail.com 
-Hotline:   0909.949.185 -  0904.05.45.46  
+LH: 0944 120 537
